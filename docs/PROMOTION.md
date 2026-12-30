@@ -1,6 +1,9 @@
-﻿# 推广文案 · 地脉 StrataTwin v0.8
+# 推广文案 · 地脉 StrataTwin v0.8
 
 > 使用原则：推广时讲“交互原型 / 合成演示 / 设计预演”，不宣称“已批准、可直接生产、自动控制”。不使用“全国领先、首创、唯一”等无法证实的绝对化表述。
+
+**在线演示：** <https://qinxianpeng.github.io/strata-twin/>  
+**GitHub：** <https://github.com/qinxianpeng/strata-twin>
 
 ## 1. GitHub About / 一句话简介
 
@@ -18,7 +21,7 @@
 
 **建议 GitHub Topics**
 
-`coal-mine` `smart-mining` `digital-twin` `longwall-mining` `hydraulic-support` `shearer` `geological-visualization` `mining-safety` `industrial-visualization` `strata-twin`
+`coal-mine` `coal-mining` `smart-mining` `digital-twin` `longwall-mining` `hydraulic-support` `shearer` `geological-visualization` `mining-safety` `mining-engineering` `industrial-visualization` `canvas2d` `strata-twin`
 
 ## 2. 主标语
 
