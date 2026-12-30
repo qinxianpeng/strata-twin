@@ -1,5 +1,11 @@
 # 地脉 StrataTwin · 综采面地质数字孪生原型
 
+[![Deploy static site to GitHub Pages](https://github.com/qinxianpeng/strata-twin/actions/workflows/pages.yml/badge.svg)](https://github.com/qinxianpeng/strata-twin/actions/workflows/pages.yml)
+[![GitHub Pages](https://img.shields.io/badge/Live%20Demo-qinxianpeng.github.io%2Fstrata--twin-35e3c1)](https://qinxianpeng.github.io/strata-twin/)
+
+**在线体验：[https://qinxianpeng.github.io/strata-twin/](https://qinxianpeng.github.io/strata-twin/)**  
+**GitHub 仓库：[https://github.com/qinxianpeng/strata-twin](https://github.com/qinxianpeng/strata-twin)**
+
 **v0.8 · 单文件静态演示 · Canvas 2D · 离线可运行**
 
 > **智慧矿山 · 煤矿智能化 · 综采工作面数字孪生 · 液压支架 · 采煤机 · 过断层设计 · 地质可视化**
@@ -79,6 +85,16 @@
 ---
 
 ## 快速打开
+
+### 在线访问
+
+[打开 GitHub Pages 在线演示](https://qinxianpeng.github.io/strata-twin/)
+
+常用直达入口：
+
+- [过断层通行校核](https://qinxianpeng.github.io/strata-twin/?view=fault&ftab=check)
+- [过断层地质剖切](https://qinxianpeng.github.io/strata-twin/?view=fault&ftab=geology)
+- [过断层工序监测](https://qinxianpeng.github.io/strata-twin/?view=fault&ftab=sequence&fstep=4)
 
 ### 直接打开
 
