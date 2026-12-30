@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Local dependencies / builds
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.env
+.env.*
+
+# Local archives / temp
+*.zip
+_session_tmp.*
